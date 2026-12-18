@@ -1,2 +1,2 @@
 # chase-run-sketch
-CHASE//RUN browser game
+Dashboard Dash browser game
